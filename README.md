@@ -1,101 +1,99 @@
 # Uche Xavier
 ### AI Automation & Workflow Engineer
 
-I design and build automation workflows that help businesses streamline operations, connect applications, manage information, and reduce repetitive manual tasks.
+I build automation workflows that take repetitive work off a small team: sorting enquiries, sending reminders, keeping records tidy. I work mostly in n8n, with Google Sheets, AI models and messaging tools such as WhatsApp and email.
 
-My focus is on practical business automation, AI integration, and building reliable workflows that solve real operational problems.
+Everything here is a **working demo, built and tested with sample data**. None of it is a live client deployment, and I haven't measured business results. Each project's README says what it does, what I tested and what it can't do yet.
 
-**Explore my work:** [AI Automation Portfolio](https://github.com/uchexavier/ai-automation-portfolio)
+---
+
+## Featured Projects
+
+### 1. Real Estate Lead Automation
+
+**Tools:** n8n, an AI model (Groq), Google Sheets, WhatsApp Business Cloud API
+
+A visitor fills in a short form. The workflow saves the enquiry to a Google Sheet, and an AI model works out whether the person is a tenant, landlord, buyer or seller and picks out the property type, location, budget and timeline. The team then gets a WhatsApp alert with the details and a priority.
+
+**Worth a look**
+- Priority follows a simple rule based on the timeline, so in my tests the same message got the same priority every time.
+- Two enquiries from the same phone number each get their own row, with no overwriting.
+- Anything a person leaves out shows as "Not provided" instead of a guess.
+
+[Read the project and watch the demo →](projects/real-estate-lead-automation/)
+
+### 2. Tailoring Order Delivery Reminder
+
+**Tools:** n8n, Google Sheets, Resend email API
+
+Two workflows for a tailoring business. One takes new orders from a web form and saves them to a Google Sheet. The other runs every morning, finds orders close to their delivery date, and emails both the client and the tailor. Each order is reminded once, and again only if its delivery date changes.
+
+I posted the first version publicly, got feedback about duplicate reminders, and rebuilt the logic to fix it. The README explains what changed.
+
+[Read the project →](projects/tailoring-order-reminder/)
+
+### 3. Order Classification and High-Value Alert
+
+**Tools:** n8n, JavaScript, Google Sheets, Gmail
+
+Orders arrive through a webhook, and a short script cleans amounts such as "75k" into numbers. Orders above ₦50,000 are saved to their own sheet and trigger an email to the owner. Smaller orders are saved without an alert.
+
+[Read the project →](projects/automated-order-reminder/)
+
+---
+
+## More Workflows
+
+Smaller workflows I've finished, and one still in progress.
+
+- **Dollar Exchange Rate Monitor:** checks exchange rates, stores the previous threshold state in Google Sheets, and sends an email alert only when a defined threshold is crossed.
+- **Inbox-to-CSV Duplicate Checker:** takes a CSV attachment from an email and adds only the new customers to a spreadsheet, skipping duplicates.
+- **Car Rental Messenger Automation (in progress):** an AI assistant that replies to customer Facebook messages about prices, available cars and common questions. The logic is built and tested, and it isn't live yet because it is waiting on Facebook's developer verification.
 
 ---
 
 ## Technical Skills & Tools
 
-**Workflow Automation**
-- n8n
-- Make.com
+| Category | Tools and Technologies |
+|---|---|
+| Workflow Automation | n8n, Make.com |
+| Data Management | Google Sheets |
+| AI Integration | AI models, structured output parsing |
+| Communication | Gmail, WhatsApp Business Cloud API |
+| Workflow Development | Webhooks, JavaScript, JSON |
+| Documentation & Version Control | Git, GitHub, Markdown |
 
-**AI & LLM Tools**
-- ChatGPT
-- Claude
-- AI-powered workflow integrations
+## About Me
 
-**Business & Productivity Tools**
-- Google Sheets
-- Google Drive
-- Gmail
-- WhatsApp Business Cloud API
+I'm building my skills in AI automation by designing, testing and documenting practical workflows. I care about automation that solves a real problem, behaves the same way every time, and is easy for a business to understand and manage.
 
-**Technical Foundations**
-- Webhooks
-- JSON
-- JavaScript for workflow customization
-- API integrations
-- Workflow logic and data processing
+## Certifications & Learning
 
-## Featured Projects
+These are all completed, and they can be verified on my [LinkedIn profile](https://www.linkedin.com/in/uchenna-francis-xavier-boniface/).
 
-### 1. Real Estate Lead Automation System
+**OpenAI Academy**
+- Applied AI Foundations (Dec 2026, valid to Jun 2027)
+- AI Foundations (Dec 2026, valid to Jun 2027)
 
-An AI-powered lead management workflow built with n8n.
+**n8n Academy**
+- n8n Quickstart (Nov 2026)
 
-- Captures property enquiries through a form.
-- Extracts structured information using AI.
-- Classifies leads by intent and urgency.
-- Stores and updates lead records in Google Sheets.
-- Sends WhatsApp notifications to the real estate team.
+**Claude Academy (Anthropic)**
+- Claude 101 (Nov 2026)
+- AI Fluency: Framework and Foundations (Nov 2026)
+- AI Capabilities and Limitations (Nov 2026)
+- Building Effective Human-Agent Teams, beta (Nov 2026)
 
-**Technologies:** n8n, AI integration, Google Sheets, WhatsApp Business Cloud API, Webhooks.
+**Make Academy**
+- Make Foundation (Aug 2026)
+- Make Basics (Sep 2026)
 
-[View Project](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/real-estate-lead-automation)
+**Currently learning:** more courses on Claude Academy, OpenAI Academy and n8n Academy, plus advanced n8n workflows, API integrations and authentication, JavaScript for automation, and error handling and monitoring. I'm taking it one course at a time.
 
-### 2. Automated Order Classification & High-Value Alert System
-
-An order-processing workflow that categorizes incoming orders based on their monetary value.
-
-- Captures order information through a webhook.
-- Normalizes monetary values using JavaScript.
-- Separates high-value orders from regular orders.
-- Stores orders in separate Google Sheets records.
-- Sends email alerts for orders above ₦50,000.
-
-**Technologies:** n8n, JavaScript, Google Sheets, Gmail, Webhooks.
-
-[View Project](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/automated-order-reminder)
-
-## Professional Development
-
-Currently expanding my knowledge and practical experience in:
-
-- API integrations and authentication.
-- JavaScript for workflow customization.
-- Database management and SQL.
-- Business application integrations.
-- AI agents and advanced AI automation.
-- Workflow deployment, monitoring, and error handling.
-
-## Certifications
-
-- Make Basics Badge
-- Make Foundation Badge
-
-## Professional Interests
-
-- AI Automation
-- Workflow Engineering
-- Business Process Automation
-- AI Integration
-- Systems Integration
-- Operational Efficiency
-
-## Connect
-
-I'm interested in connecting with professionals, businesses, and teams working in AI automation, workflow engineering, and business technology.
+---
 
 ## Contact
 
-- **Email:** uchennabuilds@gmail.com
+- **Email:** [uchennabuilds@gmail.com](mailto:uchennabuilds@gmail.com)
 - **LinkedIn:** [Uchenna Francis-Xavier Boniface](https://www.linkedin.com/in/uchenna-francis-xavier-boniface/)
-- **GitHub:** [uchexavier](https://github.com/uchexavier)
-
-**Portfolio:** [AI Automation Portfolio](https://github.com/uchexavier/ai-automation-portfolio)
+- **GitHub:** [github.com/uchexavier](https://github.com/uchexavier)
