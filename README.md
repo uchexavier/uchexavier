@@ -47,7 +47,7 @@ Orders arrive through a webhook, and a short script cleans amounts such as "75k"
 Smaller workflows I've finished, and one still in progress.
 
 - **Dollar Exchange Rate Monitor:** checks exchange rates, stores the previous threshold state in Google Sheets, and sends an email alert only when a defined threshold is crossed.
-- **Inbox-to-CSV Duplicate Checker:** takes a CSV attachment from an email and adds only the new customers to a spreadsheet, skipping duplicates.
+- **Inbox-to-Sheet Duplicate Checker:** checks an inbox every Monday for a CSV of customers, compares it with a Google Sheet by phone number, and adds only the new people. A practice project, tested with fake data. [Read the project →](projects/inbox-csv-duplicate-checker/)
 - **Car Rental Messenger Automation (in progress):** an AI assistant that replies to customer Facebook messages about prices, available cars and common questions. The logic is built and tested, and it isn't live yet because it is waiting on Facebook's developer verification.
 
 ---
@@ -76,6 +76,7 @@ These are all completed, and they can be verified on my [LinkedIn profile](https
 - AI Foundations (Dec 2026, valid to Jun 2027)
 
 **n8n Academy**
+- n8n101 - Essentials: Your First Workflows (Dec 2026)
 - n8n Quickstart (Nov 2026)
 
 **Claude Academy (Anthropic)**
