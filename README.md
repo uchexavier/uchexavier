@@ -20,7 +20,7 @@ A visitor fills in a short form. The workflow saves the enquiry to a Google Shee
 - Two enquiries from the same phone number each get their own row, with no overwriting.
 - Anything a person leaves out shows as "Not provided" instead of a guess.
 
-[Read the project and watch the demo →](projects/real-estate-lead-automation/)
+[Read the project and watch the demo →](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/real-estate-lead-automation)
 
 ### 2. Tailoring Order Delivery Reminder
 
@@ -30,7 +30,7 @@ Two workflows for a tailoring business. One takes new orders from a web form and
 
 I posted the first version publicly, got feedback about duplicate reminders, and rebuilt the logic to fix it. The README explains what changed.
 
-[Read the project →](projects/tailoring-order-reminder/)
+[Read the project →](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/tailoring-order-reminder)
 
 ### 3. Order Classification and High-Value Alert
 
@@ -38,7 +38,7 @@ I posted the first version publicly, got feedback about duplicate reminders, and
 
 Orders arrive through a webhook, and a short script cleans amounts such as "75k" into numbers. Orders above ₦50,000 are saved to their own sheet and trigger an email to the owner. Smaller orders are saved without an alert.
 
-[Read the project →](projects/automated-order-reminder/)
+[Read the project →](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/automated-order-reminder)
 
 ---
 
@@ -46,8 +46,8 @@ Orders arrive through a webhook, and a short script cleans amounts such as "75k"
 
 Smaller workflows I've finished, and one still in progress.
 
-- **Dollar Exchange Rate Monitor:** checks the dollar-to-naira rate on a schedule, stores the last result in Google Sheets, and emails an alert only when the rate newly crosses a set level.
-- **Inbox-to-Sheet Duplicate Checker:** checks an inbox every Monday for a CSV of customers, compares it with a Google Sheet by phone number, and adds only the new people. A practice project, tested with fake data. [Read the project →](projects/inbox-csv-duplicate-checker/)
+- **Dollar Exchange Rate Monitor:** checks the dollar-to-naira rate on a schedule, stores the last result in Google Sheets, and emails an alert only when the rate newly crosses a set level. [Read the project →](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/dollar-rate-monitor)
+- **Inbox-to-Sheet Duplicate Checker:** checks an inbox every Monday for a CSV of customers, compares it with a Google Sheet by phone number, and adds only the new people. A practice project, tested with fake data. [Read the project →](https://github.com/uchexavier/ai-automation-portfolio/tree/main/projects/inbox-csv-duplicate-checker)
 - **Car Rental Messenger Automation (in progress):** an AI assistant that replies to customer Facebook messages about prices, available cars and common questions. The logic is built and tested, and it isn't live yet because it is waiting on Facebook's developer verification.
 
 ---
