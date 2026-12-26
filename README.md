@@ -46,7 +46,7 @@ Orders arrive through a webhook, and a short script cleans amounts such as "75k"
 
 Smaller workflows I've finished, and one still in progress.
 
-- **Dollar Exchange Rate Monitor:** checks exchange rates, stores the previous threshold state in Google Sheets, and sends an email alert only when a defined threshold is crossed.
+- **Dollar Exchange Rate Monitor:** checks the dollar-to-naira rate on a schedule, emails an alert while it is above a set level, and records the result in Google Sheets.
 - **Inbox-to-Sheet Duplicate Checker:** checks an inbox every Monday for a CSV of customers, compares it with a Google Sheet by phone number, and adds only the new people. A practice project, tested with fake data. [Read the project →](projects/inbox-csv-duplicate-checker/)
 - **Car Rental Messenger Automation (in progress):** an AI assistant that replies to customer Facebook messages about prices, available cars and common questions. The logic is built and tested, and it isn't live yet because it is waiting on Facebook's developer verification.
 
