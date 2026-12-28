@@ -76,8 +76,9 @@ These are all completed, and they can be verified on my [LinkedIn profile](https
 - AI Foundations (Dec 2026, valid to Jun 2027)
 
 **n8n Academy**
+- Integrations: APIs & Connected Workflows (N8N102), n8n Academy, December 2026
 - n8n101 - Essentials: Your First Workflows (Dec 2026)
-- n8n Quickstart (Nov 2026)
+- n8n Quickstart (Nov 2026) 
 
 **Claude Academy (Anthropic)**
 - Claude 101 (Nov 2026)
